@@ -63,7 +63,7 @@ function render(jump=false){
  function run(t){const k=Math.min(1,(t-start)/830),a=k*k*(3-2*k);draw(v.map((x,i)=>x*a+from[i]*(1-a)));if(k<1)anim=requestAnimationFrame(run)}
  if(!jump&&!reduce&&!quiz&&view.length)anim=requestAnimationFrame(run);else draw(v)
  Q('main').classList.toggle('quiz',quiz);Q('#back').hidden=!quiz||done
- Q('#number').textContent=quiz?(done?'回看　/　蓝圈标出原位':'挑战　/　先选点，再确认'):'第 0'+(step+1)+' 站　/　04'
+ Q('#number').textContent=quiz?(done?'回看　/　蓝圈标出原位':'挑战　/　先选点，再确认'):'第 0'+(step+1)+' 站　 /　 04'
  Q('#name').textContent=quiz?(done?(Math.hypot(guess[0]-515,guess[1]-453)<32?'找到了':'再看一眼'):'折角在哪？'):names[step]
  Q('#caption').textContent=quiz?(done?'对比你选的白圈和蓝圈，看看相邻的弧有什么不同。':'在全幅上点选小折角的位置，确认前可以改点。'):words[step]
  Q('#prev').disabled=step===0;Q('#next').disabled=step===3
