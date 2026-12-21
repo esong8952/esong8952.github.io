@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一寸宇宙 · 阶段交付总览（2026-12-21）</title>
+<style>
+:root{--bg:#130d0d;--panel:#1c1413;--panel2:#241917;--line:#ffedd62e;--line2:#ffedd61a;--text:#fff4d8;--dim:#d9c9a8b8;--dim2:#c9b79588;--accent:#ffbb73;--paper:#ffd28b;--red:#a5210d;--green:#8fd3a8;--ok:#ffbb73}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 78% -8%,#3a150c 0%,#130d0d 55%) fixed,var(--bg);color:var(--text);font:15px/1.75 'PingFang SC','Microsoft YaHei',sans-serif;min-height:100svh}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.site{padding:26px 0 10px}
+.brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.stamp{display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--accent);color:var(--accent);font:600 15px/1.15 'Songti SC','STSong',serif;transform:rotate(-5deg);padding:2px 4px;text-align:center;letter-spacing:.02em}
+h1{font:600 30px/1.25 'Songti SC','STSong',serif;letter-spacing:.12em;margin:0}
+.sub{color:var(--dim);font-size:13.5px;letter-spacing:.04em;margin:6px 0 0}
+.pill{display:inline-block;font-size:12px;letter-spacing:.08em;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--dim);margin-left:8px;vertical-align:3px}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0;margin:18px 0 6px;font-size:13px;letter-spacing:.05em}
+nav.toc a{text-decoration:none;color:var(--dim)}
+nav.toc a:hover{color:var(--accent)}
+h2{font:600 22px/1.35 'Songti SC','STSong',serif;letter-spacing:.1em;color:var(--accent);margin:46px 0 14px;padding-top:6px}
+h2 small{font:400 12.5px/1 'PingFang SC',sans-serif;letter-spacing:.08em;color:var(--dim2);margin-left:10px}
+h3{font:600 16.5px/1.4 'Songti SC','STSong',serif;letter-spacing:.06em;margin:22px 0 8px;color:var(--text)}
+p{margin:8px 0}
+.lead{color:var(--dim);max-width:56em}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:10px;padding:16px 18px 14px}
+.card h3{margin:0 0 6px}
+.card p{color:var(--dim);font-size:13.5px;line-height:1.7;margin:6px 0 0}
+.card .tag{display:inline-block;font-size:11px;letter-spacing:.12em;color:#291209;background:var(--accent);border-radius:3px;padding:1px 7px;font-weight:600;margin-right:8px;vertical-align:1px}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:linear-gradient(120deg,#2a1a14 0%,#1c1413 60%);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-top:10px}
+.hero .num{font:600 64px/1 'Songti SC','STSong',serif;letter-spacing:.02em;color:var(--paper);white-space:nowrap}
+.hero .num small{font:400 17px/1 'PingFang SC',sans-serif;color:var(--dim);letter-spacing:.06em}
+.hero p{margin:4px 0;color:var(--dim);font-size:13.5px}
+.hero strong{color:var(--text);font-weight:600}
+.bar{height:10px;border-radius:99px;background:#ffedd61f;overflow:hidden;margin:14px 0 8px}
+.bar i{display:block;height:100%;width:81.4%;background:linear-gradient(90deg,#ffbb73,#ffd28b);border-radius:99px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.kpi{border:1px solid var(--line2);border-radius:8px;padding:9px 12px;background:#00000022}
+.kpi b{display:block;font:600 22px/1.2 'Songti SC',serif;color:var(--paper)}
+.kpi span{font-size:12px;color:var(--dim);letter-spacing:.04em}
+.callout{border-left:3px solid var(--accent);background:#ffbb7310;border-radius:0 8px 8px 0;padding:10px 16px;margin:14px 0;color:var(--dim);font-size:13.5px}
+.callout b{color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.chip{font:600 12.5px/1 'PingFang SC',sans-serif;border:1px solid var(--line);border-radius:6px;padding:5px 8px;color:var(--dim);letter-spacing:.03em}
+.chip.ok{border-color:#ffbb7355;color:var(--paper);background:#ffbb7312}
+.chip.wait{border-style:dashed;color:var(--dim2)}
+.chip i{font-style:normal;color:var(--green);margin-right:4px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:10px 0}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line2);vertical-align:top}
+th{color:var(--accent);font-weight:600;letter-spacing:.06em;font-size:12.5px}
+td{color:var(--dim)}
+td b,td strong{color:var(--text);font-weight:600}
+code,pre{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+code{background:#00000042;border:1px solid var(--line2);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#ffe2b8}
+pre{background:#0c0808;border:1px solid var(--line2);border-radius:8px;padding:12px 14px;overflow:auto;font-size:12.5px;line-height:1.7;color:#f3e2c4}
+pre .c{color:var(--dim2)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px;font-size:13px}
+.flow span.st{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--text);letter-spacing:.03em}
+.flow span.ar{color:var(--accent);font-size:12px}
+ul.tick{list-style:none;padding:0;margin:8px 0}
+ul.tick li{padding:5px 0 5px 22px;position:relative;color:var(--dim);font-size:13.5px}
+ul.tick li:before{content:'✓';position:absolute;left:2px;top:5px;color:var(--green);font-size:12px}
+ul.tick li b{color:var(--text)}
+.linkcard{display:block;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+.linkcard:hover{border-color:var(--accent);transform:translateY(-2px)}
+.linkcard .go{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.linkcard .url{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--dim2);word-break:break-all}
+footer{border-top:1px solid var(--line);margin-top:52px;padding:18px 0 40px;color:var(--dim2);font-size:12.5px;line-height:1.9}
+@media(max-width:640px){
+  h1{font-size:23px}
+  .hero{grid-template-columns:1fr;gap:10px;padding:18px}
+  .hero .num{font-size:48px}
+  .wrap{padding:0 16px}
+  th,td{padding:6px 7px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+<div class="brand">
+  <div class="stamp">一寸<br>宇宙</div>
+  <div>
+    <h1>乐清细纹刻纸 · 一寸宇宙<span class="pill">阶段交付总览</span></h1>
+    <p class="sub">跨尺度交互展项 · 多模型协作开发演练 · 2026-12-21 快照 · <b>合成演练，不是真实研究</b></p>
+  </div>
+</div>
+<nav class="toc" aria-label="本页目录">
+  <a href="#status">总体进度</a>
+  <a href="#online">线上可看</a>
+  <a href="#exhibit">展览线</a>
+  <a href="#research">研究线</a>
+  <a href="#models">多模型协作</a>
+  <a href="#next">还差什么</a>
+  <a href="#run">本地文件与复跑</a>
+</nav>
+</header>
+
+<h2 id="status">一、总体进度<small>43 张任务卡 · 2026-12-21</small></h2>
+<section class="hero" aria-label="进度概览">
+  <div>
+    <div class="num">35<small> / 43 张卡已通过</small></div>
+    <div class="bar"><i></i></div>
+    <p><strong>展览线</strong> 23 张（G00–G04 及前期准备）已通过 · <strong>研究线</strong> 12 张（G06、D17–D22、G07）已通过</p>
+    <p>剩余 <strong>8 张未开始</strong>：H01 / H03 / H04 / G05 / H05 / H06 / G08 / D23 —— 全部在等真实许可、作品证据、目标展机与审批等现场条件，或按需启用。</p>
+  </div>
+  <div>
+    <div class="kpis">
+      <div class="kpi"><b>2 条线</b><span>展览（导览·找回·回看·静帧备用） / 研究（A 教学 → B 迁移）</span></div>
+      <div class="kpi"><b>3 路角色</b><span>统筹复核 GPT-6.3 · 前端 MiniMax-M4 · 编码与独立验证 DeepSeek-Flash</span></div>
+      <div class="kpi"><b>2 个固定候选</b><span>展览 G04 内部候选 · 研究 G07 候选 4e14200</span></div>
+    </div>
+  </div>
+</section>
+<div class="callout"><b>边界声明：</b>当前全部内容使用<strong>虚构纸纹（SCALE / SYNTH-A / SYNTH-B）与合成演练数据</strong>。真实作品许可、目标展机、物理触屏、真实密钥保管、研究审批与正式同意均未到位——<strong>真实研究仍关闭</strong>，任何统计结果都不构成学习成效或效度结论。</div>
+
+<h3>已通过分组</h3>
+<p class="lead" style="font-size:13px">展览线（23）</p>
+<div class="chips" aria-label="展览线已通过卡片">
+  <span class="chip ok"><i>✓</i>G00 范围与接口</span><span class="chip ok"><i>✓</i>G01 样张</span><span class="chip ok"><i>✓</i>H02 视觉确认</span><span class="chip ok"><i>✓</i>G02 工程基线</span><span class="chip ok"><i>✓</i>D00 验收用例</span>
+  <span class="chip ok"><i>✓</i>D01 内容校验</span><span class="chip ok"><i>✓</i>D02 几何合法</span><span class="chip ok"><i>✓</i>D03 判分</span><span class="chip ok"><i>✓</i>D04 标尺</span><span class="chip ok"><i>✓</i>D05 切片</span><span class="chip ok"><i>✓</i>D06 状态机</span><span class="chip ok"><i>✓</i>D07 观看器</span>
+  <span class="chip ok"><i>✓</i>D08 发布清单</span><span class="chip ok"><i>✓</i>D09 内容加载</span><span class="chip ok"><i>✓</i>D10–D13 界面四件</span><span class="chip ok"><i>✓</i>G03 单件内测</span><span class="chip ok"><i>✓</i>D14 静帧备用</span><span class="chip ok"><i>✓</i>D15 本机启动器</span><span class="chip ok"><i>✓</i>D16 独立回归</span><span class="chip ok"><i>✓</i>G04 内部验收</span>
+</div>
+<p class="lead" style="font-size:13px">研究线（12）</p>
+<div class="chips" aria-label="研究线已通过卡片">
+  <span class="chip ok"><i>✓</i>G06 研究协议 YQ-AB-v1</span><span class="chip ok"><i>✓</i>D17 匿名会话存储</span><span class="chip ok"><i>✓</i>D18 两组教学与迁移</span><span class="chip ok"><i>✓</i>D19 同意·退出·研究员</span><span class="chip ok"><i>✓</i>D20a 字段映射</span><span class="chip ok"><i>✓</i>D20b 文件编码</span><span class="chip ok"><i>✓</i>D20c 批次账本</span><span class="chip ok"><i>✓</i>D20d 撤回传播</span><span class="chip ok"><i>✓</i>D20e 恢复与装配</span><span class="chip ok"><i>✓</i>D21 离线复算</span><span class="chip ok"><i>✓</i>D22 独立黑盒</span><span class="chip ok"><i>✓</i>G07 研究集成</span>
+</div>
+
+<h2 id="online">二、线上可以直接看<small>同一个 Pages 站点</small></h2>
+<div class="grid g3">
+  <a class="card linkcard" href="/">
+    <h3><span class="tag">首页样张</span>透光退镜 · 导览与回看</h3>
+    <p>A「透光退镜」四站导览 + 确认后的 B「纸样对读」回看，概念预研样张（虚构纸纹，单文件纯静态）。</p>
+    <span class="go">打开 / →</span>
+  </a>
+  <a class="card linkcard" href="/papercut-ai/">
+    <h3><span class="tag">线上站</span>纸刻 AI · 冲击力版</h3>
+    <p>乐清细纹刻纸线上站（Vue 3 重构版）：暗场叙事首页 + 故事页；即 /papercut-ai/ 当前线上版本。</p>
+    <span class="go">打开 /papercut-ai/ →</span>
+  </a>
+  <a class="card linkcard" href="/papercut-ai/legacy/">
+    <h3><span class="tag">旧版馆</span>概念原型 v1–v5 · AR · 故事</h3>
+    <p>从最早的概念原型到 v1–v5 单文件页面、AR 页与故事页合集的静态归档，用于回顾与讨论方向。</p>
+    <span class="go">打开 /papercut-ai/legacy/ →</span>
+  </a>
+</div>
+<p class="lead" style="font-size:12.5px;color:var(--dim2)">本页即新入口：<span class="url">https://esong8952.github.io/yqyz/</span>（阶段交付总览）。上列三个链接是此前已发布的样张与旧版归档。</p>
+
+<h2 id="exhibit">三、展览线 · 单件内测与静帧备用<small>G03 → G04 · 2026-12-20 内部验收</small></h2>
+<div class="grid g2">
+  <div class="card">
+    <h3>已经能走通的访客路径</h3>
+    <p>四站导览（刀口 → 鱼鳞 → 纹带 → 全幅，逐级退远）→ 全幅「找回原位」（线索卡 + 点选确认，无对错反馈）→ 确认后切到 B 对照回看；回看可手动重开，闲置 75 秒提示、满 90 秒清场。</p>
+    <p>支持键盘与触屏模拟；<b>静帧备用</b>：深层瓦片故障时保留当前站与候选点并切换四帧定距画面，任一帧失败给出重载入口；清单/版本校验失败则直接中止，不降级。</p>
+  </div>
+  <div class="card">
+    <h3>复核证据（开发机 Chrome）</h3>
+    <ul class="tick">
+      <li><b>G04 整套 Playwright：</b>96 项通过、2 项按配置跳过（覆盖桌面 1440×900 与触屏 390×844 模拟）</li>
+      <li><b>D14 静帧集成：</b>桌面 + 触屏各 7 项通过；<b>D16 独立回归：</b>15 项通过、1 项跳过（三点四级往返误差 &lt; 0.00002 CSS px）</li>
+      <li><b>单元与真实图像工具：</b>367 项通过（含 libvips 真实切图）；生产构建通过、工具夹具 3/3</li>
+      <li><b>展览/研究隔离：</b>研究构建与 G04 生产产物逐字节相同；研究入口不进入展览构建</li>
+    </ul>
+  </div>
+</div>
+<h3>本机一键演示（Node 24，只读回环服务，离线可用）</h3>
+<pre><span class="c"># G03 单件内测包（真实组件 + 6000×4000 虚构纸纹 SCALE，四站·找回·回看）</span>
+解压 一寸宇宙/output/G03/一寸宇宙-G03内测.zip
+cd 一寸宇宙-G03内测 &amp;&amp; node start.mjs        <span class="c"># 打开 http://127.0.0.1:8765/</span>
+
+<span class="c"># G04 虚构夹具静帧演练包（含静帧备用；内部演练用）</span>
+解压 一寸宇宙/output/G04-虚构夹具演练/一寸宇宙-G04虚构夹具静帧演练.zip
+cd package &amp;&amp; node start.mjs</pre>
+
+<h2 id="research">四、研究线 · 从存储到独立复算全线贯通<small>G06 → D17–D22 → G07 · 2026-12-21 验收</small></h2>
+<p class="lead">研究流程（协议 <code>YQ-AB-v1</code>，仅合成演练）：</p>
+<div class="flow" aria-label="研究流程">
+  <span class="st">知情同意（演练文案）</span><span class="ar">→</span>
+  <span class="st">A 教学 4×15 秒 · 连续缩放 / 固定裁帧</span><span class="ar">→</span>
+  <span class="st">A 首次定位（无反馈）</span><span class="ar">→</span>
+  <span class="st">B 定位 · 估长 · 解释</span><span class="ar">→</span>
+  <span class="st">结束才揭示</span><span class="ar">→</span>
+  <span class="st">研究员导出 / 撤回 / 核对</span>
+</div>
+<div class="grid g2" style="margin-top:12px">
+  <div class="card">
+    <h3>数据与隐私设计</h3>
+    <ul class="tick">
+      <li><b>交换包 7 件：</b>研究会话 / 研究事件 / 研究答卷（CSV + JSONL）＋批次核对清单；清单不自引用，逐文件 SHA-256 与行数</li>
+      <li><b>受限字段不露面：</b>分配号位、明文凭据、凭据摘要、撤回索引一律剥离；纸号仅进出受控 JSONL；撤回后整会话删除并删除旧批</li>
+      <li><b>题区不下发：</b>浏览器只拿精简后的 <code>view.json</code>（无题区 / 锚点 / 线索框 / 标定值），原 <code>pack.json</code> 请求 404；B 内容到 A 提交后才加载</li>
+      <li><b>撤回：</b>加密映射 + 跨库恢复日志；已用号位不重发；旧导出批按关联清单逐项交人工处置（不声称远程擦除）</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>质量闸门（各卡独立复核）</h3>
+    <ul class="tick">
+      <li><b>D17 存储：</b>答案、提交事件与会话进度同事务；重复确认返回原回执；26 项 Chrome 用例</li>
+      <li><b>D20 导出与撤回：</b>字段映射冻结 → 逐字节编码 → 独立批次账本 → 加密撤回 → 故障恢复与装配（7 件交换包、单字段篡改整批隔离）</li>
+      <li><b>D21 独立复算：</b>不调用实现，自带解析与几何重判（4 个落点 0 / 1 / 40.71559897631373 / 0 mm）；bootstrap <code>mulberry32-v1</code> · 种子 <code>20261220</code> · 10000 次；独立 Python 复算通过</li>
+      <li><b>G07 集成：</b>固定候选 <code>4e14200</code>；两组实时时序（每站 ≈15.0 秒）；宽屏 + 触屏模拟 18/18；撤回后合并重导复算通过</li>
+      <li><b>D22 独立黑盒：</b>10/10 通过（网络 / DOM 泄漏扫描、断写注入、连点确认、撤回合并重导、刷新、断网冷启）+ 统筹跨步骤补测 2/2</li>
+    </ul>
+  </div>
+</div>
+<h3>本机演练固定候选（需 Node 24 + Chrome；不含真实数据）</h3>
+<pre>cd 一寸宇宙-工作区/Research/app
+node tests/integration/research/serve.mjs --verify   <span class="c"># 核对固定候选 4e14200 对应的九项构建摘要</span>
+node tests/integration/research/serve.mjs            <span class="c"># 打开 http://127.0.0.1:5197/</span>
+
+<span class="c"># 演练：自行勾选同意 → 连续组一轮、分幅组一轮（每轮四站 15 秒，再完成 A 定位 / B 定位 / 估长 / 纸号）
+# 结束后展开「研究员 · 本机批次与撤回」：导出 G07-01 → 撤回一人 → 导出 G07-02（连续组退出后为空组，不计算差值）
+# 离线复算报告：</span>
+node tools/analysis/cli.ts --json</pre>
+
+<h2 id="models">五、多模型协作的做法<small>任务卡 43 张 · 逐卡回执与复核</small></h2>
+<table>
+  <thead><tr><th>角色</th><th>主责范围</th><th>本轮/代表交付</th></tr></thead>
+  <tbody>
+    <tr><td><b>统筹 · 复核 · 集成</b><br><span style="font-size:12px;color:var(--dim2)">GPT-6.3</span></td><td>契约与接口冻结、根依赖与入口、复核返修、集成验收；D20c–e 直接实现</td><td>G02 框架、G06 研究协议、D20c 账本、D20d 撤回、D20e 恢复、G07 集成</td></tr>
+    <tr><td><b>前端界面</b><br><span style="font-size:12px;color:var(--dim2)">MiniMax-M4</span></td><td>D10–D14 界面与静帧备用；D18 两组教学与迁移、D19 同意 / 退出 / 研究员操作</td><td>四站导览、找回、回看、静帧备用、研究同意与作答外壳</td></tr>
+    <tr><td><b>编码与独立验证</b><br><span style="font-size:12px;color:var(--dim2)">DeepSeek-Flash</span></td><td>校验 / 几何 / 判分 / 标尺 / 切片 / 状态机 / 观看器适配（D01–D09 等）；D20a 字段映射、D20b 编码；D21 离线复算与 D22 黑盒（独立新会话）</td><td>D20a（dc7f34a → 复核修订合并）、D21（1258e4f → 复核修订）、D22（3f48d6a → 复测通过）</td></tr>
+  </tbody>
+</table>
+<ul class="tick">
+  <li><b>一卡一工作区一分支：</b>每卡只写自己的目录、不碰契约与入口；提交说明以卡号开头；回执必须带基线、文件、实跑命令与通过数、关键反例、未测项</li>
+  <li><b>先写失败测试再实现：</b>四张关键卡都留下"先红后绿"记录；验收以独立手写数值 / 独立 Python 参考为预期，不读取被测输出反推</li>
+  <li><b>复核不是走过场：</b>统筹在独立复核分支先补反例再修订——D20a 补 6 项反例（提交对账、盲评闭区间、清单完整性、LF 防护等）、D21 补 9 项反例（空 CSV、时间倒退、分配组别、越界、缺第三原评等）、D22 补 2 项跨步骤测试后签核</li>
+  <li><b>独立验证：</b>D16 独立浏览器回归、D21 离线复算、D22 独立黑盒均由实现者之外的新会话完成，只交测试与缺陷单，不改被测实现</li>
+</ul>
+
+<h2 id="next">六、还差什么<small>剩余 8 张 · 全部依赖真实世界条件</small></h2>
+<table>
+  <thead><tr><th>卡</th><th>内容</th><th>等什么</th></tr></thead>
+  <tbody>
+    <tr><td><b>H01</b></td><td>作品与素材许可</td><td>项目组：真实作品授权、影像与使用范围（研究/展览）</td></tr>
+    <tr><td><b>H03</b></td><td>作品证据：标定、题区复核、许可原件</td><td>项目组：两位复核者题区、标定记录、许可证据</td></tr>
+    <tr><td><b>H04</b> → <b>G05</b></td><td>目标设备现场验收 → 展览交付</td><td>展机、现场条件；等 H03</td></tr>
+    <tr><td><b>H05</b> → <b>H06</b> → <b>G08</b></td><td>研究审批 → 正式研究 / 真实 A·B 内容 → 研究交付</td><td>校内审批、同意书、真实研究材料、保留期与密钥保管；等 H03</td></tr>
+    <tr><td><b>D23</b></td><td>可选微距配准复核工具</td><td>按需启用（须有获准补拍）；等 H03</td></tr>
+  </tbody>
+</table>
+<div class="callout">也就是说：<b>工程侧已全部就绪，卡点都在现实条件</b>——许可、作品证据、展机与审批。在这些到位前，可展示的只有虚构纸纹 / 合成演练版本。</div>
+
+<h2 id="run">七、本地文件地图与复跑命令</h2>
+<div class="grid g2">
+  <div class="card">
+    <h3>主仓库 <code>一寸宇宙/</code></h3>
+    <p><code>README.md</code>（当前进度）· <code>架构设计与解决方案.md</code>（20 节正文）· <code>决策/06研究验收.md</code>（研究复核）· <code>决策/07研究集成.md</code>（固定候选）· <code>决策/03集成.md</code>、<code>04展览候选.md</code>（展览）· <code>多模型协作包/派工看板.html</code>（43 卡看板，本地打开）· <code>样张/</code> · <code>output/</code>（G03 内测包、G04 静帧演练包、PDF）</p>
+  </div>
+  <div class="card">
+    <h3>研究工作区 <code>一寸宇宙-工作区/Research/</code></h3>
+    <p>研究分支 <code>research/integration</code>（含 D17–D22、G07 全部代码与证据）· <code>app/tools/analysis/</code>（D21 复算器）· <code>app/src/storage/batch/recovery/HANDOFF.md</code>（固定交接）· 各卡 <code>evidence/</code> 原始日志与独立 Python 核对脚本</p>
+  </div>
+</div>
+<h3>常用复跑</h3>
+<pre>cd 一寸宇宙-工作区/Research/app
+npm run typecheck
+npm test -- --maxWorkers=1                      <span class="c"># 全量单测（含 D17–D22、G07 交接夹具）</span>
+node tools/analysis/cli.ts --json               <span class="c"># D21 独立复算报告（allOk=true，标记 synthetic-only）</span>
+npm run test:browser -- -c tests/e2e/research/playwright.config.ts tests/e2e/research   <span class="c"># D22 独立黑盒 10 项（约 4.3 分钟）</span></pre>
+
+<footer>
+<p>一寸宇宙 · 乐清细纹刻纸跨尺度交互展项 —— 阶段交付总览。本页为静态摘要，所有数字取自 2026-12-21 仓库快照（任务看板 35/43 已通过）。</p>
+<p>全部画面与数据均为虚构纸纹 / 合成演练：不构成真实研究、学习成效或效度结论；真实研究尚未开放。要体验可交互的版本，请按本页命令在本机运行 G03 内测包或 G07 研究候选。</p>
+</footer>
+
+</div>
+</body>
+</html>
