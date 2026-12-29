@@ -1,12 +1,9 @@
-# 一寸宇宙 · 透光退镜导览（预研样张）
+# esong8952.github.io
 
-乐清细纹刻纸跨尺度交互展项「一寸宇宙」的导览与回看概念样张。
+汪宋军（`esong8952`）的 GitHub Pages 根站与公开项目导航入口。
 
-- 在线查看：https://esong8952.github.io/
-- 单文件纯静态页面（内联 CSS / JS / SVG，无外部资源、无网络请求）；`index.html` 即样张副本。
-- 画面使用虚构纸纹与几何示意，不是正式作品影像；本页是预研样张，不是最终展项（正式版待装配）。
-- 包含 A「透光退镜」四站导览与确认后的 B「纸样对读」回看两套界面；支持键盘 ←/→ 与「减少动态」开关。
-
-## 阶段交付总览（2026-12-21）
-
-- [一寸宇宙 · 阶段交付总览](https://esong8952.github.io/yqyz/)：35/43 卡进度、展览线与研究线成果、多模型协作方式、本机演示与复跑命令。
+- 在线访问：https://esong8952.github.io/
+- 个人作品集主站：https://esong8952.github.io/wangsongjun-portfolio/
+- we ontology 介绍页：https://esong8952.github.io/we-ontology-intro/
+- HopeStart 岗位方向自评筛选器：https://esong8952.github.io/hopestart-direction-filter/
+- 薪资计算器：https://esong8952.github.io/salary-calculator/
